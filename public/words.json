@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-03T21:49:34Z",
+ "syncedAt": "2026-12-15T21:55:38Z",
  "source": "Notion 英语复习词库",
- "count": 290,
+ "count": 293,
  "words": [
   {
    "id": "0f8a82371f",
@@ -6258,6 +6258,72 @@
    "notes": "例（2026-11-18 会议，Mordaunt Cct 4）：I guess with multiple tenants, with the client wanting to take on some of the tenants.（我想是因为租户很多，而且业主还想自己承接其中一些租户。）\n例（2026-11-18 会议，Mordaunt Cct 4）：But again, where we're currently sitting is knowing that there's still a live operation on site, there's some multiple tenants still there, but [inaudible]（不过就我们现在的情况来说，现场还在正常运营，还有好几家租户在，但是[听不清]）",
    "material": "",
    "created": "2026-11-20 05:31:34Z"
+  },
+  {
+   "id": "4333c0a0b8",
+   "en": "line drawing",
+   "zh": "线图（产品线描图，常用于说明书、规格书）",
+   "cat": "行业术语",
+   "examples": [
+    {
+     "en": "Please add the line drawing with dimensions to the product manual.",
+     "zh": "请在说明书里加上带尺寸的线图。",
+     "hit": "line drawing"
+    },
+    {
+     "en": "The line drawing is the same as before.",
+     "zh": "线图和之前一样。",
+     "hit": "line drawing"
+    }
+   ],
+   "usage": "",
+   "notes": "",
+   "material": "",
+   "created": "2026-12-15 04:45:37Z"
+  },
+  {
+   "id": "eb4691ee11",
+   "en": "junction box",
+   "zh": "接线盒（简写 J-box）",
+   "cat": "安装与结构",
+   "examples": [
+    {
+     "en": "The driver sits inside the junction box behind the fitting.",
+     "zh": "驱动装在灯具后面的接线盒里。",
+     "hit": "junction box"
+    },
+    {
+     "en": "Please add the junction box to the product manual drawing.",
+     "zh": "请在说明书的图里加上接线盒。",
+     "hit": "junction box"
+    }
+   ],
+   "usage": "",
+   "notes": "",
+   "material": "",
+   "created": "2026-12-15 04:54:09Z"
+  },
+  {
+   "id": "4e24e88121",
+   "en": "kitted",
+   "zh": "成套的；配成套装供应的（kit 套件；kitted out 配备齐全）",
+   "cat": "商务用语",
+   "examples": [
+    {
+     "en": "The downlight is supplied kitted with the driver and the remote.",
+     "zh": "这款筒灯是带驱动和遥控器成套供应的。",
+     "hit": "kitted"
+    },
+    {
+     "en": "Is this price for the kitted version or the light only?",
+     "zh": "这个价格是套装版的，还是只有灯体？",
+     "hit": "kitted"
+    }
+   ],
+   "usage": "",
+   "notes": "",
+   "material": "",
+   "created": "2026-12-15 05:24:17Z"
   }
  ]
 }

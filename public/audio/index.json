@@ -1,6 +1,6 @@
 {
  "voice": "en-GB-RyanNeural",
- "count": 848,
+ "count": 857,
  "files": {
   "Accessories": "67a7c6bb1587.mp3",
   "The data sheet lists the accessories separately, including the honeycomb and the trim.": "020cecd36889.mp3",
@@ -849,6 +849,15 @@
   "general": "7098d68640b9.mp3",
   "integrate": "d641783962ce.mp3",
   "exterior": "a2a4ae52ef86.mp3",
-  "multiple": "14a4f6332cf6.mp3"
+  "multiple": "14a4f6332cf6.mp3",
+  "line drawing": "f1ea3184486b.mp3",
+  "Please add the line drawing with dimensions to the product manual.": "a3a30f0b87a0.mp3",
+  "The line drawing is the same as before.": "9416ff37bc0f.mp3",
+  "junction box": "5d3a620147da.mp3",
+  "The driver sits inside the junction box behind the fitting.": "c65f98da82b3.mp3",
+  "Please add the junction box to the product manual drawing.": "f60fe25f8d6d.mp3",
+  "kitted": "c56ad6ee6d7f.mp3",
+  "The downlight is supplied kitted with the driver and the remote.": "80f85cd6fb29.mp3",
+  "Is this price for the kitted version or the light only?": "fa5cda2c78dd.mp3"
  }
 }
