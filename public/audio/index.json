@@ -1,6 +1,6 @@
 {
  "voice": "en-GB-RyanNeural",
- "count": 857,
+ "count": 860,
  "files": {
   "Accessories": "67a7c6bb1587.mp3",
   "The data sheet lists the accessories separately, including the honeycomb and the trim.": "020cecd36889.mp3",
@@ -858,6 +858,9 @@
   "Please add the junction box to the product manual drawing.": "f60fe25f8d6d.mp3",
   "kitted": "c56ad6ee6d7f.mp3",
   "The downlight is supplied kitted with the driver and the remote.": "80f85cd6fb29.mp3",
-  "Is this price for the kitted version or the light only?": "fa5cda2c78dd.mp3"
+  "Is this price for the kitted version or the light only?": "fa5cda2c78dd.mp3",
+  "housing": "ec5af81804d9.mp3",
+  "The housing is made of die-cast aluminium for better heat dissipation.": "cd902e0c3814.mp3",
+  "Is the fixture body powder-coated in matte black?": "d3102bedd832.mp3"
  }
 }

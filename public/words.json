@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-15T21:55:38Z",
+ "syncedAt": "2026-12-19T21:57:29Z",
  "source": "Notion 英语复习词库",
- "count": 293,
+ "count": 294,
  "words": [
   {
    "id": "0f8a82371f",
@@ -6324,6 +6324,27 @@
    "notes": "",
    "material": "",
    "created": "2026-12-15 05:24:17Z"
+  },
+  {
+   "id": "bdbde1903a",
+   "en": "housing",
+   "zh": "灯体；灯具外壳",
+   "cat": "安装与结构",
+   "examples": [
+    {
+     "en": "The housing is made of die-cast aluminium for better heat dissipation.",
+     "zh": "灯体采用压铸铝材质，散热更好。",
+     "hit": "housing"
+    },
+    {
+     "en": "Is the fixture body powder-coated in matte black?",
+     "zh": "这个灯体是哑光黑喷粉吗？注：口语或工厂沟通也常说 fixture body / lamp body。"
+    }
+   ],
+   "usage": "",
+   "notes": "",
+   "material": "",
+   "created": "2026-12-18 08:30:53Z"
   }
  ]
 }
