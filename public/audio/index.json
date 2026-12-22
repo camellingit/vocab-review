@@ -1,6 +1,6 @@
 {
  "voice": "en-GB-RyanNeural",
- "count": 860,
+ "count": 863,
  "files": {
   "Accessories": "67a7c6bb1587.mp3",
   "The data sheet lists the accessories separately, including the honeycomb and the trim.": "020cecd36889.mp3",
@@ -861,6 +861,9 @@
   "Is this price for the kitted version or the light only?": "fa5cda2c78dd.mp3",
   "housing": "ec5af81804d9.mp3",
   "The housing is made of die-cast aluminium for better heat dissipation.": "cd902e0c3814.mp3",
-  "Is the fixture body powder-coated in matte black?": "d3102bedd832.mp3"
+  "Is the fixture body powder-coated in matte black?": "d3102bedd832.mp3",
+  "flare": "f9881ab006bd.mp3",
+  "There is some flare around the edge of the beam.": "343c26185ee4.mp3",
+  "Adding a honeycomb louvre helps reduce light flare.": "0011fa2f504d.mp3"
  }
 }

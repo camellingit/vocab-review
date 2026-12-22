@@ -1,7 +1,7 @@
 {
- "syncedAt": "2026-12-19T21:57:29Z",
+ "syncedAt": "2026-12-22T21:54:11Z",
  "source": "Notion 英语复习词库",
- "count": 294,
+ "count": 295,
  "words": [
   {
    "id": "0f8a82371f",
@@ -5438,7 +5438,7 @@
     {
      "en": "Is the existing track 1 circuit or 3 circuit?",
      "zh": "现场原有的轨道是单回路还是三回路？",
-     "hit": "1 circuit"
+     "hit": "3 circuit"
     },
     {
      "en": "With a 3 circuit track, we can control the spotlights in three separate groups.",
@@ -6345,6 +6345,28 @@
    "notes": "",
    "material": "",
    "created": "2026-12-18 08:30:53Z"
+  },
+  {
+   "id": "a9487042ec",
+   "en": "flare",
+   "zh": "副光斑；杂散光；光晕",
+   "cat": "光学电气",
+   "examples": [
+    {
+     "en": "There is some flare around the edge of the beam.",
+     "zh": "光斑边缘有一点副光斑/杂散光。",
+     "hit": "flare"
+    },
+    {
+     "en": "Adding a honeycomb louvre helps reduce light flare.",
+     "zh": "加蜂窝防眩网可以减少副光斑和杂散光。",
+     "hit": "flare"
+    }
+   ],
+   "usage": "",
+   "notes": "",
+   "material": "",
+   "created": "2026-12-21 03:42:32Z"
   }
  ]
 }
